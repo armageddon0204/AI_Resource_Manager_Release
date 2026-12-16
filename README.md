@@ -3,6 +3,8 @@
 [English](#english) · [繁體中文](#繁體中文)
 
 ## English
+# I'm launching AI Resource Manager (ARM) on SaaSHub!
+# Support the launch: [https://www.saashub.com/launch/s/ai-resource-manager]
 
 **AI Resource Manager (ARM)** is a local-first desktop application by ArmSoftz for managing AI API requests, token usage, estimated costs, and model performance across multiple providers.
 
